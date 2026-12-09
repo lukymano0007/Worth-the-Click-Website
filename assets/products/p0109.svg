@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+    <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EEF1FF"/><stop offset="1" stop-color="#E9E3FF"/></linearGradient>
+    <linearGradient id="obj" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16C6B7"/><stop offset="1" stop-color="#263E8C"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#26345B" flood-opacity=".18"/></filter></defs>
+    <rect width="640" height="440" rx="34" fill="url(#bg)"/>
+    <circle cx="510" cy="88" r="58" fill="#fff" opacity=".48"/><circle cx="108" cy="340" r="82" fill="#fff" opacity=".38"/>
+    <ellipse cx="320" cy="356" rx="190" ry="24" fill="#AAB4D4" opacity=".35"/>
+    <g filter="url(#shadow)"><rect x="220" y="100" width="200" height="220" rx="34" fill="url(#obj)"/><rect x="245" y="128" width="150" height="150" rx="18" fill="#182849"/><circle cx="320" cy="302" r="7" fill="#fff"/></g><text x="320" y="410" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#334166">USB-C Hub</text></svg>
